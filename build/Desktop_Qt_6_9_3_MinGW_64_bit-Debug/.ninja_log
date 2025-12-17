@@ -1,0 +1,20 @@
+# ninja log v6
+48	304	7840782883611853	Veterinaria_autogen/timestamp	19c3eb605ae5bd7e
+260	415	7840674868828612	D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Veterinaria_autogen/EWIEGA46WW/qrc_icono.cpp	fc852ab82923e712
+960	5231	7840779196234232	CMakeFiles/Veterinaria.dir/Veterinaria_autogen/mocs_compilation.cpp.obj	ba8aedcef6f69627
+48	304	7840782883611853	Veterinaria_autogen/mocs_compilation.cpp	19c3eb605ae5bd7e
+48	304	7840782883611853	D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Veterinaria_autogen/timestamp	19c3eb605ae5bd7e
+48	304	7840782883611853	D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Veterinaria_autogen/mocs_compilation.cpp	19c3eb605ae5bd7e
+965	5150	7840779196284220	CMakeFiles/Veterinaria.dir/main.cpp.obj	473f5d416f561fbe
+305	5839	7840782886187829	CMakeFiles/Veterinaria.dir/mainwindow.cpp.obj	a448166352482cf0
+5839	6420	7840782941525473	Veterinaria.exe	c374547824918c01
+185	1228	7840605528488663	CMakeFiles/Veterinaria.dir/mascota.cpp.obj	252e512ffb03a33b
+976	4473	7840779196384223	CMakeFiles/Veterinaria.dir/cliente.cpp.obj	49e06ea59ffcf854
+260	415	7840674868828612	Veterinaria_autogen/EWIEGA46WW/qrc_icono.cpp	fc852ab82923e712
+422	538	7840674869062681	CMakeFiles/Veterinaria.dir/Veterinaria_autogen/EWIEGA46WW/qrc_icono.cpp.obj	fb97fc460854d9c1
+65	287	7840784073167450	Veterinaria_autogen/timestamp	19c3eb605ae5bd7e
+65	287	7840784073167450	Veterinaria_autogen/mocs_compilation.cpp	19c3eb605ae5bd7e
+65	287	7840784073167450	D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Veterinaria_autogen/timestamp	19c3eb605ae5bd7e
+65	287	7840784073167450	D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/Veterinaria_autogen/mocs_compilation.cpp	19c3eb605ae5bd7e
+288	5879	7840784075403299	CMakeFiles/Veterinaria.dir/mainwindow.cpp.obj	a448166352482cf0
+5879	6496	7840784131320762	Veterinaria.exe	c374547824918c01

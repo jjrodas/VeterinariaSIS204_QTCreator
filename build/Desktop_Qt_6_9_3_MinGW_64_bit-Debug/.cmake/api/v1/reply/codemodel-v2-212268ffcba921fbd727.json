@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-8ab9b76c1ae369a9a637.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Veterinaria",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Veterinaria::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Veterinaria-Debug-608171c9d4b551125952.json",
+					"name" : "Veterinaria",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Veterinaria_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Veterinaria_autogen-Debug-14b8b60a71010603740f.json",
+					"name" : "Veterinaria_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Veterinaria_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Veterinaria_autogen_timestamp_deps-Debug-47613f736a749f30589a.json",
+					"name" : "Veterinaria_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug",
+		"source" : "D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

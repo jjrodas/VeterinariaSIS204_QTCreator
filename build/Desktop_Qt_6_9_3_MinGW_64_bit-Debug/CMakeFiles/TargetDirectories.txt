@@ -1,0 +1,9 @@
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/Veterinaria.dir
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/Veterinaria_autogen_timestamp_deps.dir
+D:/Universidad/TI_2-2025/SIS204(Estructura)/Laboratorio/Proyecto QT/Veterinaria/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/Veterinaria_autogen.dir
